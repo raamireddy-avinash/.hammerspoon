@@ -99,3 +99,11 @@ function bindWindows(modifier)
   bind({"alt", "shift","cmd"} , "Left",  moveAllWindowsToPrimaryDisplay)
   bind({"alt", "shift","cmd"} , "Right",  moveAllWindowsToSecondaryDisplay)
 end
+
+-- Function to bind window cycling shortcuts
+function bindWindowCycling()
+  -- Map cmd+esc to trigger cmd+` (backtick) for external keyboard compatibility
+  bind("cmd", "escape", function()
+    hs.eventtap.keyStroke({"cmd"}, "`")
+  end)
+end
