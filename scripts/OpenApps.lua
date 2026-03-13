@@ -113,34 +113,28 @@ end
 -- Open apps
 function openAllApps(modifier)
   bind(modifier, "S", open("Safari"))
-  bind(modifier, "E", open("Google Chrome"))
-  
-  -- bind(modifier, "F", open("Firefox"))
+  -- bind(modifier, "E", open("Google Chrome"))
+
   bind(modifier, "G", open("GitHub Desktop"))
   bind(modifier, "N", open("Notes"))
   bind(modifier, "L", open("Openlens"))
   bind(modifier, "T", open("Microsoft Teams"))
   bind(modifier, "O", open("Microsoft Outlook"))
   bind(modifier, "V", open("Visual Studio Code"))
-  -- bind(modifier, "W", open("Slack"))
-  -- bind(modifier, "X", open("Xcode"))
-  -- bind(modifier, "B", open("Notepadnext"))
+  bind(modifier, "V", open("Visual Studio Code"))
   bind(modifier, "C", open("Citrix Viewer"))
 end
 
 -- Open apps with cursor focus (for testing)
 function openAllAppsWithFocus(modifier)
   bind(modifier, "S", openWithCursorFocus("Safari"))
-  bind(modifier, "E", openWithCursorFocus("Google Chrome"))
-  bind(modifier, "C", openWithCursorFocus("Citrix Viewer"))
-  -- bind(modifier, "F", openWithCursorFocus("Firefox"))
+  -- bind(modifier, "S", openWithCursorFocus("Google Chrome"))
+
   bind(modifier, "G", openWithCursorFocus("GitHub Desktop"))
   bind(modifier, "N", openWithCursorFocus("Notes"))
   bind(modifier, "L", openWithCursorFocus("Openlens"))
   bind(modifier, "T", openWithCursorFocus("Microsoft Teams"))
   bind(modifier, "O", open("Microsoft Outlook"))
   bind(modifier, "V", openWithCursorFocus("Visual Studio Code"))
-  -- bind(modifier, "W", openWithCursorFocus("Slack"))
-  -- bind(modifier, "X", openWithCursorFocus("Xcode"))
-  -- bind(modifier, "B", openWithCursorFocus("Notepadnext"))
+  bind(modifier, "V", openWithCursorFocus("Code"))
 end
