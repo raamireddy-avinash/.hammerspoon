@@ -19,4 +19,5 @@ bind(modifier, "tab", moveToNextScreen)
 bindWindows(modifier)
 bindWindows(hyper)
 
+-- Keyboard Management
 bind({"ctrl", "cmd", "alt"}, "K", startCleaning)
